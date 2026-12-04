@@ -1,4 +1,4 @@
-![Manish Yadav — systems programming and low latency. C++, Rust, and Linux.](assets/profile-banner.png)
+![Pixel-art banner showing Manish Yadav, systems programming, C++, Rust, and Linux beside a CRT with an animated signal trace.](assets/pixel-arcade.gif)
 
 I’m Manish. I build systems projects in Rust and study modern C++ on Linux. I’m drawn to the engineering side of high-frequency trading (HFT), especially what happens between a packet arriving and an order book updating.
 
@@ -6,17 +6,11 @@ I’m Manish. I build systems projects in Rust and study modern C++ on Linux. I�
 
 ## Featured projects
 
-**[LAN Audio](https://github.com/manishY-iitm/lan-audio)** · Rust, UDP, native audio
-
-Streams system audio from Windows to macOS over a LAN. It captures audio with WASAPI loopback, sends it in UDP packets with sequence numbers and timestamps, and plays it back through CoreAudio. The project supports PCM and Opus.
-
-**[QuantIntel](https://github.com/manishY-iitm/QuantIntel)** · Python, event studies
-
-A research project that turns public corporate disclosures into structured events and uses historical market data to test hypotheses about them.
-
-**[COMPASS](https://github.com/manishY-iitm/Student-Manager)** · React, TypeScript
-
-A learning navigator that uses diagnostics to help developers choose a starting point across tracks like systems programming, Linux, and distributed systems.
+| | Project | What it does |
+| :---: | --- | --- |
+| <img src="assets/pixel-audio.png" width="56" alt=""> | **[LAN Audio](https://github.com/manishY-iitm/lan-audio)** | Streams Windows system audio to macOS over UDP. Built in Rust with WASAPI loopback, sequence numbers and timestamps, and CoreAudio playback. |
+| <img src="assets/pixel-market.png" width="56" alt=""> | **[QuantIntel](https://github.com/manishY-iitm/QuantIntel)** | Turns public corporate disclosures into structured events and tests hypotheses against historical market data in Python. |
+| <img src="assets/pixel-compass.png" width="56" alt=""> | **[COMPASS](https://github.com/manishY-iitm/Student-Manager)** | Uses diagnostics to help developers pick a starting point in systems programming, Linux, and distributed systems. Built with React and TypeScript. |
 
 ## What I’m exploring
 
